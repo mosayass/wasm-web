@@ -1,0 +1,9 @@
+import '@fontsource/noto-serif/latin-400.css';
+import '@fontsource/noto-serif/latin-500.css';
+import '@fontsource/noto-serif/latin-600.css';
+import '@fontsource/outfit/latin-400.css';
+import '@fontsource/outfit/latin-500.css';
+import '@fontsource/outfit/latin-600.css';
+import '@fontsource/noto-naskh-arabic/arabic-400.css';
+import '@fontsource/noto-naskh-arabic/arabic-500.css';
+import '@fontsource/noto-naskh-arabic/arabic-600.css';

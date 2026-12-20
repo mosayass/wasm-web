@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account &amp; Data Deletion — Alqalam القلم | Wasm Technologies</title>
+    <meta
+      name="description"
+      content="Delete your Alqalam القلم account and data in-app or via online request. Developer: Ihab A. A. Abuwardah."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/alqalam/legal.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="/" class="wordmark">Wasm Technologies</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/alqalam" class="site-nav__link">Alqalam</a>
+          <a href="/alqalam/support" class="site-nav__link">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="doc-main">
+      <div class="container">
+        <div class="doc-body">
+          <nav class="lang-jump-row" aria-label="Language jump links">
+            <div class="jump-bar">
+              <a href="#en" lang="en">English</a>
+              <span class="jump-bar__sep" aria-hidden="true">|</span>
+              <a href="#ar" lang="ar">العربية</a>
+            </div>
+          </nav>
+
+          <section id="en" class="lang-section" lang="en" dir="ltr" aria-labelledby="en-title">
+          <span class="section-kicker">English</span>
+          <h1 id="en-title">Delete Your Alqalam القلم Account &amp; Data</h1>
+
+          <dl class="meta-list">
+            <div class="meta-list__row">
+              <dt>App:</dt>
+              <dd>Alqalam القلم</dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>Developer:</dt>
+              <dd>Ihab A. A. Abuwardah</dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>Support Contact:</dt>
+              <dd><a href="mailto:wasmtechnologies@gmail.com">wasmtechnologies@gmail.com</a></dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>Canonical URL:</dt>
+              <dd><a href="https://wasmtechnologies.com/alqalam/delete-account">https://wasmtechnologies.com/alqalam/delete-account</a></dd>
+            </div>
+          </dl>
+
+          <p>
+            You can permanently delete your Alqalam القلم account and all associated data either inside the app or from
+            this web page (without reinstalling the app).
+          </p>
+
+          <h2>Option 1: Delete Inside the App (Fastest)</h2>
+          <ol>
+            <li>Open <strong>Alqalam القلم</strong> and sign in.</li>
+            <li>Go to the <strong>Profile</strong> tab.</li>
+            <li>Under <strong>Account</strong>, tap <strong>Delete account</strong> and confirm.</li>
+          </ol>
+
+          <h2>Option 2: Request Deletion Online (No App Needed)</h2>
+          <p>
+            If you uninstalled the app or signed in with Email, Google, or Apple, submit a deletion request using the
+            form below or by emailing <a href="mailto:wasmtechnologies@gmail.com">wasmtechnologies@gmail.com</a>
+            directly.
+          </p>
+
+          <form class="request-form" data-delete-form="en">
+            <div class="form-field">
+              <label for="en-email">Registered Account Email</label>
+              <input
+                id="en-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                placeholder="you@example.com"
+              />
+              <p class="form-hint">
+                Include your Apple Private Relay email if you chose &ldquo;Hide My Email&rdquo; with Sign in with Apple.
+              </p>
+            </div>
+
+            <div class="form-field">
+              <label for="en-signin">Sign-in Method Used</label>
+              <select id="en-signin" name="signin" required>
+                <option value="Email / Password">Email / Password</option>
+                <option value="Google Sign-In">Google Sign-In</option>
+                <option value="Sign in with Apple">Sign in with Apple</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="en-request">Request Type</label>
+              <select id="en-request" name="requestType" required>
+                <option value="Delete my Alqalam القلم account">
+                  Delete my Alqalam القلم account (permanent deletion after 14-day grace period)
+                </option>
+                <option value="Delete only my handwriting samples">
+                  Delete only my handwriting samples (keep my account active)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Open Pre-Filled Email Request</button>
+              <a href="mailto:wasmtechnologies@gmail.com?subject=Delete%20my%20Alqalam%20account">
+                Or email wasmtechnologies@gmail.com directly
+              </a>
+            </div>
+
+            <div class="fallback-box" data-fallback hidden>
+              <p class="fallback-box__title">
+                No email client opened? Copy this message and send it to
+                <a href="mailto:wasmtechnologies@gmail.com">wasmtechnologies@gmail.com</a>:
+              </p>
+              <pre class="fallback-box__pre" data-preview></pre>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary" data-copy>Copy Email Text</button>
+                <span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </form>
+
+          <p>
+            <strong>Verification:</strong> To prevent unauthorized deletion, we will send a confirmation message to
+            your registered account email before processing web requests.
+          </p>
+
+          <h2>What Gets Deleted &amp; Timeline</h2>
+          <div class="note-box">
+            <p>
+              <strong>14-Day Grace Period:</strong> Once confirmed (in-app or via web verification), your sessions are
+              revoked immediately (including Sign in with Apple tokens where applicable) and your account is scheduled
+              for permanent deletion after 14 days. Logging back in during those 14 days cancels the deletion.
+            </p>
+          </div>
+
+          <h3>Permanently Deleted After 14 Days</h3>
+          <ul>
+            <li>
+              Account identity data (name, email, credentials, Google/Apple login links, verification codes, refresh
+              tokens).
+            </li>
+            <li>User profile and app preferences.</li>
+            <li>All memorization and practice history (sessions, attempts, mistakes).</li>
+            <li>All uploaded handwriting stroke JSON files and dataset metadata.</li>
+          </ul>
+
+          <h3>What Is Kept</h3>
+          <p>
+            Nothing is retained after the 14-day purge completes, except where retention is strictly required by law or
+            security logs ([RETENTION_NOTE]). Deleting stored samples excludes them from future training, though
+            statistical patterns already learned by previously trained AI models cannot be retroactively removed.
+          </p>
+          <p>
+            For full details, see our
+            <a href="https://wasmtechnologies.com/alqalam/privacy">Privacy Policy</a>,
+            <a href="https://wasmtechnologies.com/alqalam/terms">Terms of Use</a>, or
+            <a href="https://wasmtechnologies.com/alqalam/support">Support</a>.
+          </p>
+        </section>
+
+        <hr class="hairline" />
+
+        <section id="ar" class="lang-section" lang="ar" dir="rtl" aria-labelledby="ar-title">
+          <span class="section-kicker">العربية</span>
+          <h1 id="ar-title">حذف حسابك وبياناتك في تطبيق Alqalam القلم</h1>
+
+          <dl class="meta-list">
+            <div class="meta-list__row">
+              <dt>التطبيق:</dt>
+              <dd>Alqalam القلم</dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>المطوّر:</dt>
+              <dd class="ltr-inline">Ihab A. A. Abuwardah</dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>البريد الإلكتروني للدعم:</dt>
+              <dd><a href="mailto:wasmtechnologies@gmail.com" class="ltr-inline">wasmtechnologies@gmail.com</a></dd>
+            </div>
+            <div class="meta-list__row">
+              <dt>الرابط المعتمد:</dt>
+              <dd><a href="https://wasmtechnologies.com/alqalam/delete-account" class="ltr-inline">https://wasmtechnologies.com/alqalam/delete-account</a></dd>
+            </div>
+          </dl>
+
+          <p>
+            يمكنك حذف حسابك في Alqalam القلم وجميع البيانات المرتبطة به نهائياً من داخل التطبيق أو عبر هذه الصفحة (دون
+            الحاجة لإعادة تثبيت التطبيق).
+          </p>
+
+          <h2>الخيار الأول: الحذف من داخل التطبيق (الأسرع)</h2>
+          <ol>
+            <li>افتح تطبيق <strong>Alqalam القلم</strong> وسجّل الدخول.</li>
+            <li>انتقل إلى تبويب <strong>الملف الشخصي (Profile)</strong>.</li>
+            <li>ضمن قسم <strong>الحساب (Account)</strong>، اضغط على <strong>حذف الحساب (Delete account)</strong> وأكّد الطلب.</li>
+          </ol>
+
+          <h2>الخيار الثاني: طلب الحذف عبر الويب (دون التطبيق)</h2>
+          <p>
+            إذا كنت قد حذفت التطبيق، أو سجّلت الدخول عبر البريد الإلكتروني أو Google أو Apple، أرسل طلب الحذف عبر
+            النموذج أدناه أو عبر إرسال بريد إلكتروني مباشر إلى
+            <a href="mailto:wasmtechnologies@gmail.com" class="ltr-inline">wasmtechnologies@gmail.com</a>.
+          </p>
+
+          <form class="request-form" data-delete-form="ar">
+            <div class="form-field">
+              <label for="ar-email">البريد الإلكتروني المسجّل في حسابك</label>
+              <input
+                id="ar-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                dir="ltr"
+                placeholder="you@example.com"
+              />
+              <p class="form-hint">
+                أدخل بريد Apple الخاص إذا استخدمت ميزة «إخفاء بريدي الإلكتروني» عند تسجيل الدخول عبر Apple.
+              </p>
+            </div>
+
+            <div class="form-field">
+              <label for="ar-signin">طريقة تسجيل الدخول</label>
+              <select id="ar-signin" name="signin" required>
+                <option value="البريد وكلمة المرور (Email / Password)">البريد وكلمة المرور</option>
+                <option value="Google (Google Sign-In)">Google</option>
+                <option value="Apple (Sign in with Apple)">Apple</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="ar-request">نوع الطلب</label>
+              <select id="ar-request" name="requestType" required>
+                <option value="حذف حسابي في Alqalam القلم">
+                  حذف حسابي في Alqalam القلم (حذف نهائي بعد فترة السماح 14 يوماً)
+                </option>
+                <option value="حذف عينات الكتابة اليدوية فقط">
+                  حذف عينات الكتابة اليدوية فقط (مع الإبقاء على الحساب نشطاً)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">فتح رسالة بريد جاهزة بالطلب</button>
+              <a href="mailto:wasmtechnologies@gmail.com?subject=%D8%AD%D8%B0%D9%81%20%D8%AD%D8%B3%D8%A7%D8%A8%D9%8A%20%D9%81%D9%8A%20Alqalam">
+                أو راسلنا مباشرة على <span class="ltr-inline">wasmtechnologies@gmail.com</span>
+              </a>
+            </div>
+
+            <div class="fallback-box" data-fallback hidden>
+              <p class="fallback-box__title">
+                لم يُفتح تطبيق البريد؟ انسخ نص الرسالة أدناه وأرسلها إلى
+                <a href="mailto:wasmtechnologies@gmail.com" class="ltr-inline">wasmtechnologies@gmail.com</a>:
+              </p>
+              <pre class="fallback-box__pre" data-preview></pre>
+              <div class="form-actions">
+                <button type="button" class="btn-secondary" data-copy>نسخ نص الرسالة</button>
+                <span class="copy-status" data-copy-status role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </form>
+
+          <p>
+            <strong>التحقق من الهوية:</strong> لحماية حسابك من الحذف غير المصرّح به، سنرسل رسالة تأكيد إلى بريدك
+            الإلكتروني المسجّل قبل تنفيذ طلبات الويب.
+          </p>
+
+          <h2>ماذا يُحذف والجدول الزمني</h2>
+          <div class="note-box">
+            <p>
+              <strong>فترة السماح (14 يوماً):</strong> فور تأكيد الطلب، تُلغى جلساتك النشطة فوراً (بما في ذلك إلغاء رموز
+              تسجيل الدخول عبر Apple عند الاقتضاء) ويُجدوَل الحذف النهائي بعد 14 يوماً. يؤدي تسجيل الدخول مجدداً خلال
+              الـ 14 يوماً إلى إلغاء الحذف.
+            </p>
+          </div>
+
+          <h3>البيانات التي تُحذف نهائياً بعد 14 يوماً</h3>
+          <ul>
+            <li>
+              بيانات الهوية والحساب (الاسم، البريد، بيانات الدخول، روابط تسجيل الدخول عبر Google/Apple، رموز التحقق،
+              ورموز الجلسات).
+            </li>
+            <li>الملف الشخصي وتفضيلات التطبيق.</li>
+            <li>كامل سجل الحفظ والتدريب (الجلسات، المحاولات، والأخطاء).</li>
+            <li>جميع ملفات JSON لعينات الكتابة اليدوية وبياناتها الوصفية.</li>
+          </ul>
+
+          <h3>ما يُحتفظ به</h3>
+          <p>
+            لا يُحتفظ بأي بيانات بعد اكتمال الحذف النهائي بعد 14 يوماً، باستثناء ما يفرضه القانون أو سجلات الأمان
+            التقنية المؤقتة (<span class="ltr-inline">[RETENTION_NOTE]</span>). يؤدي حذف العينات إلى استبعادها من أي
+            تدريب مستقبلي، مع العلم أن الأنماط الإحصائية التي تعلمتها النماذج المدرّبة مسبقاً لا يمكن إزالتها بأثر
+            رجعي.
+          </p>
+          <p>
+            لمزيد من التفاصيل راجع
+            <a href="https://wasmtechnologies.com/alqalam/privacy">سياسة الخصوصية</a>
+            أو
+            <a href="https://wasmtechnologies.com/alqalam/terms">شروط الاستخدام</a>
+            أو
+            <a href="https://wasmtechnologies.com/alqalam/support">صفحة الدعم</a>.
+          </p>
+        </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="doc-footer">
+      <div class="container doc-footer__inner">
+        <span>Wasm Technologies &middot; Developer: Ihab A. A. Abuwardah</span>
+        <div class="doc-footer__links">
+          <a href="/alqalam/privacy">Privacy</a>
+          <a href="/alqalam/terms">Terms</a>
+          <a href="/alqalam/delete-account" aria-current="page">Delete Account</a>
+          <a href="/alqalam/support">Support</a>
+          <a href="mailto:wasmtechnologies@gmail.com">wasmtechnologies@gmail.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var SUPPORT_EMAIL = 'wasmtechnologies@gmail.com';
+        var forms = document.querySelectorAll('[data-delete-form]');
+
+        function copyText(text, statusEl, okLabel, failLabel) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(
+              function () {
+                statusEl.textContent = okLabel;
+              },
+              function () {
+                statusEl.textContent = failLabel;
+              }
+            );
+            return;
+          }
+          try {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            statusEl.textContent = okLabel;
+          } catch (err) {
+            statusEl.textContent = failLabel;
+          }
+        }
+
+        forms.forEach(function (form) {
+          var lang = form.getAttribute('data-delete-form');
+          var fallbackBox = form.querySelector('[data-fallback]');
+          var previewEl = form.querySelector('[data-preview]');
+          var copyBtn = form.querySelector('[data-copy]');
+          var statusEl = form.querySelector('[data-copy-status]');
+          var latestText = '';
+
+          form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            var email = form.elements.email.value.trim();
+            var signin = form.elements.signin.value;
+            var requestType = form.elements.requestType.value;
+
+            var subject =
+              lang === 'ar'
+                ? requestType
+                : requestType;
+
+            var body =
+              lang === 'ar'
+                ? 'التطبيق: Alqalam القلم\n' +
+                  'نوع الطلب: ' + requestType + '\n' +
+                  'البريد الإلكتروني المسجّل: ' + email + '\n' +
+                  'طريقة تسجيل الدخول: ' + signin + '\n\n' +
+                  'يرجى إرسال رسالة تأكيد إلى البريد المسجّل أعلاه لإتمام الطلب.'
+                : 'App: Alqalam القلم\n' +
+                  'Request Type: ' + requestType + '\n' +
+                  'Registered Account Email: ' + email + '\n' +
+                  'Sign-in Method: ' + signin + '\n\n' +
+                  'Please send a confirmation email to the registered address above to process this request.';
+
+            latestText =
+              (lang === 'ar' ? 'إلى: ' : 'To: ') + SUPPORT_EMAIL + '\n' +
+              (lang === 'ar' ? 'الموضوع: ' : 'Subject: ') + subject + '\n\n' +
+              body;
+
+            previewEl.textContent = latestText;
+            fallbackBox.hidden = false;
+            statusEl.textContent = '';
+
+            var mailtoUrl =
+              'mailto:' +
+              SUPPORT_EMAIL +
+              '?subject=' +
+              encodeURIComponent(subject) +
+              '&body=' +
+              encodeURIComponent(body);
+            window.location.href = mailtoUrl;
+          });
+
+          copyBtn.addEventListener('click', function () {
+            copyText(
+              latestText,
+              statusEl,
+              lang === 'ar' ? 'تم النسخ إلى الحافظة.' : 'Copied to clipboard.',
+              lang === 'ar' ? 'تعذّر النسخ تلقائياً؛ يرجى التحديد والنسخ يدوياً.' : 'Please select and copy the text manually.'
+            );
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
