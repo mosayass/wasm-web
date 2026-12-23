@@ -1,0 +1,12 @@
+{
+  // Cloudflare static hosting: serves dist/ at clean URLs (no trailing slash) with 404.html.
+  "name": "wasm-technologies-web",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "wasmtechnologies.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -27,3 +27,6 @@ dist-ssr
 private_policy.txt
 private_policy.txt.txt
 
+
+# Local Cloudflare runtime files
+.wrangler
