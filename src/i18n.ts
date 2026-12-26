@@ -84,14 +84,14 @@ export interface AlqalamCopy {
 export const NAV_COPY: Record<Language, NavCopy> = {
   en: {
     ariaLabel: 'Primary',
-    alqalam: 'Alqalam',
+    alqalam: 'Qalam',
     support: 'Support',
     toggleLabel: 'العربية',
     toggleAriaLabel: 'Switch language to Arabic',
   },
   ar: {
     ariaLabel: 'التنقل الرئيسي',
-    alqalam: 'القلم',
+    alqalam: 'قلم',
     support: 'الدعم',
     toggleLabel: 'EN',
     toggleAriaLabel: 'Switch language to English',
@@ -107,17 +107,17 @@ export const COPY: Record<Language, HomeCopy> = {
       headline: 'Quiet software for focused study and applied AI.',
       intro:
         'Wasm Technologies is an independent software studio crafting calm, purposeful tools that respect attention and privacy. We pair thoughtful typography and restrained interfaces with on-device intelligence.',
-      cta: 'Explore Alqalam',
+      cta: 'Explore Qalam',
     },
     product: {
       sectionLabel: 'Featured Product',
       status: 'Coming Soon',
-      titlePrimary: 'Alqalam',
-      titleSecondary: 'القلم',
+      titlePrimary: 'Qalam',
+      titleSecondary: 'قلم',
       titleSecondaryLang: 'ar',
       description:
-        'A serene companion for Quran memorization, built around natural writing and reflection. Alqalam uses on-device Arabic handwriting recognition to help you review verses directly by hand.',
-      cta: 'View Alqalam',
+        'A serene companion for Quran memorization, built around natural writing and reflection. Qalam uses on-device Arabic handwriting recognition to help you review verses directly by hand.',
+      cta: 'View Qalam',
     },
     footer: {
       brand: 'Wasm Technologies',
@@ -133,17 +133,17 @@ export const COPY: Record<Language, HomeCopy> = {
       headline: 'برمجيات هادئة للدراسة المركّزة والذكاء الاصطناعي التطبيقي.',
       intro:
         'وسم للتقنيات استوديو برمجيات مستقل يبني أدوات هادئة وهادفة تحترم تركيزك وخصوصيتك. نجمع بين التصميم المتقن والواجهات البسيطة والذكاء الاصطناعي على الجهاز.',
-      cta: 'تعرّف على القلم',
+      cta: 'تعرّف على «قلم»',
     },
     product: {
       sectionLabel: 'المنتج الرئيسي',
       status: 'قريبًا',
-      titlePrimary: 'القلم',
-      titleSecondary: 'Alqalam',
+      titlePrimary: 'قلم',
+      titleSecondary: 'Qalam',
       titleSecondaryLang: 'en',
       description:
-        'رفيق هادئ لحفظ القرآن الكريم، بُني حول الكتابة الطبيعية والتدبّر. يعتمد «القلم» على التعرّف على خط اليد العربي على الجهاز لمراجعة الآيات بالكتابة المباشرة.',
-      cta: 'صفحة القلم',
+        'رفيق هادئ لحفظ القرآن الكريم، بُني حول الكتابة الطبيعية والتدبّر. يعتمد «قلم» على التعرّف على خط اليد العربي على الجهاز لمراجعة الآيات بالكتابة المباشرة.',
+      cta: 'صفحة «قلم»',
     },
     footer: {
       brand: 'وسم للتقنيات',
@@ -155,13 +155,13 @@ export const COPY: Record<Language, HomeCopy> = {
 
 export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
   en: {
-    documentTitle: 'Alqalam القلم — Wasm Technologies',
+    documentTitle: 'Qalam قلم — Wasm Technologies',
     brand: 'Wasm Technologies',
     nav: NAV_COPY.en,
     hero: {
       status: 'Coming Soon',
-      titlePrimary: 'Alqalam',
-      titleSecondary: 'القلم',
+      titlePrimary: 'Qalam',
+      titleSecondary: 'قلم',
       titleSecondaryLang: 'ar',
       lead: 'Quran memorization and writing practice with on-device Arabic handwriting recognition.',
       summary:
@@ -195,7 +195,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     download: {
       sectionLabel: 'Download',
       title: 'Mobile releases in preparation',
-      note: 'Alqalam will be published on Google Play and the Apple App Store under developer Ihab A. A. Abuwarda.',
+      note: 'Qalam will be published on Google Play and the Apple App Store under developer Ihab A. A. Abuwarda.',
       googlePlay: 'Google Play',
       appStore: 'App Store',
       comingSoon: 'Coming Soon',
@@ -236,13 +236,13 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     },
   },
   ar: {
-    documentTitle: 'القلم Alqalam — وسم للتقنيات',
+    documentTitle: 'قلم Qalam — وسم للتقنيات',
     brand: 'وسم للتقنيات',
     nav: NAV_COPY.ar,
     hero: {
       status: 'قريباً',
-      titlePrimary: 'القلم',
-      titleSecondary: 'Alqalam',
+      titlePrimary: 'قلم',
+      titleSecondary: 'Qalam',
       titleSecondaryLang: 'en',
       lead: 'حفظ القرآن الكريم والتدرّب على كتابته عبر التعرّف على خط اليد العربي على الجهاز.',
       summary:
@@ -276,7 +276,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     download: {
       sectionLabel: 'التحميل',
       title: 'إصدارات الهواتف والأجهزة اللوحية قيد التجهيز',
-      note: 'سيُنشر تطبيق القلم على متجري \u2066Google Play\u2069 و\u2066App Store\u2069 باسم المطوّر \u2066Ihab A. A. Abuwarda\u2069.',
+      note: 'سيُنشر تطبيق قلم على متجري \u2066Google Play\u2069 و\u2066App Store\u2069 باسم المطوّر \u2066Ihab A. A. Abuwarda\u2069.',
       googlePlay: 'Google Play',
       appStore: 'App Store',
       comingSoon: 'قريباً',
