@@ -4,7 +4,7 @@ Standing rules for all agents working in `wasm-technologies-web`.
 
 ## Brand & Legal
 - **Wasm Technologies** is an independent software studio brand. Do **not** write "Inc.", "Ltd.", "LLC", or claim registered corporate status.
-- Apps are currently published under developer **Ihab A. A. Abuwardah**.
+- Apps are currently published under developer **Ihab A. A. Abuwarda**.
 
 ## Design Direction
 - **Anthropic-inspired editorial minimalism**: calm, high-whitespace, typography-first layout structured with `1px` hairline dividers.

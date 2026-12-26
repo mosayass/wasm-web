@@ -195,7 +195,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     download: {
       sectionLabel: 'Download',
       title: 'Mobile releases in preparation',
-      note: 'Alqalam will be published on Google Play and the Apple App Store under developer Ihab A. A. Abuwardah.',
+      note: 'Alqalam will be published on Google Play and the Apple App Store under developer Ihab A. A. Abuwarda.',
       googlePlay: 'Google Play',
       appStore: 'App Store',
       comingSoon: 'Coming Soon',
@@ -230,7 +230,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     footer: {
       brand: 'Wasm Technologies',
       developerLabel: 'Developer',
-      developerName: 'Ihab A. A. Abuwardah',
+      developerName: 'Ihab A. A. Abuwarda',
       email: 'support@wasmtechnologies.com',
       copyright: (year: number) => `© ${year} Wasm Technologies`,
     },
@@ -276,7 +276,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     download: {
       sectionLabel: 'التحميل',
       title: 'إصدارات الهواتف والأجهزة اللوحية قيد التجهيز',
-      note: 'سيُنشر تطبيق القلم على متجري \u2066Google Play\u2069 و\u2066App Store\u2069 باسم المطوّر \u2066Ihab A. A. Abuwardah\u2069.',
+      note: 'سيُنشر تطبيق القلم على متجري \u2066Google Play\u2069 و\u2066App Store\u2069 باسم المطوّر \u2066Ihab A. A. Abuwarda\u2069.',
       googlePlay: 'Google Play',
       appStore: 'App Store',
       comingSoon: 'قريباً',
@@ -311,7 +311,7 @@ export const ALQALAM_COPY: Record<Language, AlqalamCopy> = {
     footer: {
       brand: 'وسم للتقنيات',
       developerLabel: 'المطوّر',
-      developerName: 'Ihab A. A. Abuwardah',
+      developerName: 'Ihab A. A. Abuwarda',
       email: 'support@wasmtechnologies.com',
       copyright: (year: number) => `© ${year} وسم للتقنيات`,
     },
